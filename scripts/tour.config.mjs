@@ -82,7 +82,7 @@ const CHANNEL = [[51.1275, 1.338], [51.1263, 1.3382], [51.1234, 1.3404], [51.121
 // routed along real railways by fetch-rail.mjs and cached in data/rail/.
 export const transfers = [
   { id: "train-bristol-london", offTour: true, date: "2024-04-04", depart: "17:45", arrive: "19:43", mode: "train", name: "Bristol → London Paddington", note: "GWR into London", from: STN.bristol, to: STN.paddington, via: [] },
-  { id: "train-london-dover", offTour: true, date: "2024-04-04", depart: "20:30", arrive: "21:50", mode: "train", name: "St Pancras → Dover Priory", note: "Southeastern high speed via Ashford International", from: STN.stPancras, to: STN.doverPriory, via: [STN.ashford] },
+  { id: "train-london-dover", offTour: true, date: "2024-04-04", depart: "20:30", arrive: "21:50", mode: "train", name: "St Pancras → Dover Priory", note: "Southeastern, changing at Ashford International", from: STN.stPancras, to: STN.doverPriory, via: [STN.ashford] },
   { id: "ferry-dover-dunkirk", date: "2024-04-05", depart: "08:45", arrive: "10:50", mode: "ferry", name: "Dover → Dunkirk", note: "DFDS crossing (photos show it leaving Dover at 08:49)", path: [...CHANNEL, [51.00418, 2.19767]] },
   { id: "train-arnhem-utrecht", date: "2024-04-10", depart: "14:05", arrive: "14:45", mode: "train", name: "Arnhem → Utrecht", note: "Then cycled on to Breukelen and the campsite", from: STN.arnhem, to: STN.utrecht, via: [] },
   { id: "train-breukelen-utrecht", date: "2024-04-10", depart: "18:45", arrive: "19:05", mode: "train", name: "Breukelen → Utrecht", note: "Into Utrecht for food and beers", from: STN.breukelen, to: STN.utrecht, via: [] },
@@ -105,7 +105,7 @@ export const isOffTour = (pts) => pts.every((p) => p.lon < 1.6);
 
 // Per-day headline used in the sidebar and map tooltips.
 export const dayTitles = {
-  "2024-04-04": { title: "Bristol → London → Dover", subtitle: "Two trains and a ride across London" },
+  "2024-04-04": { title: "Bristol → London → Dover", subtitle: "Three trains and a ride across London" },
   "2024-04-05": { title: "Dover → Dunkirk → Bruges", subtitle: "Ferry over, then along the Flemish coast" },
   "2024-04-06": { title: "Bruges → Antwerp", subtitle: "Via Kaprijke, Zelzate & Moerbeke to the Scheldt" },
   "2024-04-07": { title: "Antwerp → Diest", subtitle: "Into the Kempen" },
