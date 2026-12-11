@@ -81,6 +81,8 @@ We crossed into the Netherlands at the border marker on the Grote Heide at about
 
 Straight up the Market Garden corridor: through Eindhoven, over the lift bridge at Son and past the C-47 memorial at the Son drop zone, then on through Sint-Oedenrode, Veghel and Uden. At Eerde there's an aeroplane climbing frame, so I did some parkour on it, Ronaldo posed with a beer and a beret, and we did the first of our *A Bridge Too Far* film-pose comparisons, Michael Caine edition.
 
+Somewhere around here, either today or tomorrow towards Nijmegen and Arnhem, we were absolutely flying across the flat with the wind behind us. Every now and then we'd stop, chug a can of beer, then get back to racing each other.
+
 We took the dyke path into Grave for the 82nd Airborne memorial at the bridge, then the drop zone memorial at Overasselt under a heavy sky. We were riding to the campsite late and got caught in a rainstorm just before the supermarket near the campsite, so we stocked up on beers and food there and then had to cycle the rest of the way in a downpour and pitch our tents in it.
 
 Probably the funniest night of the trip. We paid €5 to put all our wet clothes in the tumble dryer, which didn't run long enough to actually dry any of them, so Ronaldo ended up using the campsite's free iron to dry his clothes, declaring "camping is so fun" as he went. There was an awning with some benches to shelter under, so we hung the rest of the washing out there and ate and drank beer under it.
@@ -92,7 +94,7 @@ Probably the funniest night of the trip. We paid €5 to put all our wet clothes
 ### **Wednesday, 10 April 2024**
 * **Route:** Overasselt ➔ Nijmegen ➔ Arnhem ➔ Utrecht (Train) ➔ Breukelen ➔ Utrecht (Train, evening)
 
-The washing was still drying in the shelter when we packed up. We rode through Nijmegen and over the Waal, then on to Arnhem for the main event, the John Frost Bridge: the bridge too far. We rode over it, posed on it and read the plaque, then went to the Airborne monument. I'd carried an umbrella the whole way just to recreate the umbrella shot from 1944 on the bridge, and we put our photos next to Anthony Hopkins as John Frost to compare. Worth it.
+The washing was still drying in the shelter when we packed up. We rode through Nijmegen and over the Waal, then on to Arnhem for the main event, the John Frost Bridge: the bridge too far. We rode over it, posed on it and read the plaque, then went to the Airborne monument. Mike had carried an umbrella the whole way just to recreate the umbrella shot from 1944 on the bridge, and we put our photos next to Anthony Hopkins as John Frost to compare. Worth it.
 
 From Arnhem Centraal we took the train to Utrecht, then cycled up Amsterdamsestraatweg to Breukelen and the campsite. After pitching camp we cycled back to Breukelen station at sunset and took the train into Utrecht for food and beers along the Oudegracht and on Breedstraat, then got the train back and rode to the campsite.
 
